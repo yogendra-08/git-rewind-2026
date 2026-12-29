@@ -28,6 +28,15 @@ A magazine-style, ten-screen recap of your public GitHub activity.
 | **No sign-in** | Public GitHub data is fetched directly from a username |
 | **Keyboard friendly** | Navigate with `←`, `→`, `Enter`, and `Escape` |
 
+## 📸 Screenshots
+
+| | | |
+|:--:|:--:|:--:|
+| ![Git Rewind screenshot 1](Screenshots/1.png) | ![Git Rewind screenshot 2](Screenshots/2.png) | ![Git Rewind screenshot 3](Screenshots/3.png) |
+| ![Git Rewind screenshot 4](Screenshots/4.png) | ![Git Rewind screenshot 5](Screenshots/5.png) | ![Git Rewind screenshot 6](Screenshots/6.png) |
+| ![Git Rewind screenshot 7](Screenshots/7.png) | ![Git Rewind screenshot 8](Screenshots/8.png) | ![Git Rewind screenshot 9](Screenshots/9.png) |
+| ![Git Rewind screenshot 10](Screenshots/10.png) | ![Git Rewind screenshot 11](Screenshots/11.png) | ![Git Rewind screenshot 12](Screenshots/12.png) |
+
 ## 🗂️ The rewind
 
 1. **Opening** — a cinematic start
